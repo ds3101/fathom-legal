@@ -1,0 +1,223 @@
+:root {
+  --bg: #0f071c;
+  --surface: #190d2e;
+  --surface-hover: #231240;
+  --border: rgba(184, 148, 250, 0.22);
+  --accent: #9058fa;
+  --accent-glow: #b894fa;
+  --text-primary: #f5f2ff;
+  --text-secondary: #c2b8d9;
+  --text-muted: #9588b3;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: radial-gradient(circle at top center, #251047 0%, var(--bg) 52%);
+  color: var(--text-primary);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.65;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 28px 20px 56px;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 20px;
+  margin-bottom: 28px;
+  border-bottom: 1px solid var(--border);
+}
+
+.brand,
+.brand-mark {
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  color: var(--accent-glow);
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.nav-links {
+  display: flex;
+  gap: 16px;
+}
+
+.nav-links a {
+  color: var(--text-secondary);
+  text-decoration: none;
+  font-size: 0.92rem;
+  font-weight: 500;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: var(--text-primary);
+}
+
+.hero {
+  text-align: center;
+  padding: 36px 12px 32px;
+}
+
+.hero .brand-mark {
+  display: inline-block;
+  margin-bottom: 10px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: rgba(144, 88, 250, 0.12);
+}
+
+.hero h1 {
+  margin: 0 0 10px;
+  font-size: 2.25rem;
+  letter-spacing: -0.02em;
+}
+
+.subtitle {
+  margin: 0 auto;
+  max-width: 560px;
+  color: var(--text-secondary);
+  font-size: 1.05rem;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.nav-card {
+  display: flex;
+  flex-direction: column;
+  padding: 22px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  text-decoration: none;
+  color: inherit;
+  transition: background 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
+}
+
+.nav-card:hover {
+  background: var(--surface-hover);
+  border-color: var(--accent);
+  transform: translateY(-2px);
+}
+
+.nav-card h2 {
+  margin: 0 0 8px;
+  font-size: 1.2rem;
+  color: var(--text-primary);
+}
+
+.nav-card p {
+  margin: 0 0 16px;
+  font-size: 0.94rem;
+  color: var(--text-secondary);
+  flex: 1;
+}
+
+.card-link {
+  color: var(--accent-glow);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.doc {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 32px 28px;
+}
+
+.doc h1 {
+  margin: 0 0 6px;
+  font-size: 2rem;
+  letter-spacing: -0.02em;
+}
+
+.meta {
+  margin: 0 0 26px;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.doc section {
+  margin-bottom: 24px;
+}
+
+.doc section:last-child {
+  margin-bottom: 0;
+}
+
+.doc h2 {
+  margin: 0 0 8px;
+  font-size: 1.15rem;
+  color: var(--text-primary);
+}
+
+.doc p,
+.doc ul {
+  margin: 0 0 10px;
+  color: var(--text-secondary);
+  font-size: 0.98rem;
+}
+
+.doc ul {
+  padding-left: 20px;
+}
+
+.doc li {
+  margin-bottom: 6px;
+}
+
+.doc a {
+  color: var(--accent-glow);
+  text-decoration: none;
+}
+
+.doc a:hover {
+  text-decoration: underline;
+}
+
+.external-link {
+  font-weight: 600;
+}
+
+.footer {
+  margin-top: 32px;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+.footer a {
+  color: var(--text-secondary);
+  text-decoration: none;
+}
+
+.footer a:hover {
+  color: var(--text-primary);
+}
+
+@media (max-width: 560px) {
+  .doc {
+    padding: 24px 18px;
+  }
+  .hero h1 {
+    font-size: 1.85rem;
+  }
+}
